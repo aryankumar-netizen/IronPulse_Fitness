@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem("ironpulse-theme") === "dark" ? "dark" : "light";
+                document.documentElement.setAttribute("data-theme", t);
+                var m = document.querySelector('meta[name="color-scheme"]');
+                if (m) m.setAttribute("content", t);
+            } catch (e) {}
+        })();
+    </script>
+    <title>About Club | IronPulse Fitness — Gulshan-e-Maymar, Karachi</title>
+    <meta name="keywords" content="about IronPulse Fitness, gym facilities Gulshan-e-Maymar, imported gym equipment Karachi, ladies gym slot Karachi">
+    <meta name="description" content="Learn about IronPulse Fitness at Main Club, Sector Z-4, Gulshan-e-Maymar, Karachi — commercial strength floor, certified coaches, custom meal plans, and separate ladies hours.">
+    <meta property="og:title" content="About IronPulse Fitness — Gulshan-e-Maymar, Karachi">
+    <meta property="og:description" content="500+ active members, 120+ transformations, imported strength racks, and 11 AM–4 PM private ladies hours.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1200&q=85">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/coaching-pro.css" rel="stylesheet">
+</head>
+
+<body>
+    <a href="#main-content" class="visually-hidden-focusable">Skip to main content</a>
+    <header>
+        <nav class="navbar navbar-expand-lg ip-navbar" aria-label="Primary Navigation">
+            <div class="container-xxl px-3 px-lg-4">
+                <a href="index.html" class="navbar-brand" aria-label="IronPulse Fitness Home">
+                    <svg class="ip-brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                        <rect width="64" height="64" rx="14" fill="#111812" stroke="#252A20" stroke-width="2"/>
+                        <path d="M32 8L52 15.5V31C52 43.5 43.5 52.8 32 56C20.5 52.8 12 43.5 12 31V15.5L32 8Z" fill="var(--ec-accent)" fill-opacity="0.22" stroke="var(--ec-accent)" stroke-width="2.5"/>
+                        <path d="M18 28H21V36H18V28ZM43 28H46V36H43V28ZM22 24.5H25.5V39.5H22V24.5ZM38.5 24.5H42V39.5H38.5V24.5ZM25.5 30.2H38.5V33.8H25.5V30.2Z" fill="#FFFFFF"/>
+                    </svg>
+                    <span>IronPulse<span style="color:var(--ec-accent);">Fitness</span></span>
+                </a>
+                <div class="d-flex align-items-center gap-2 ms-auto d-lg-none">
+                    <button type="button" class="ip-theme-toggle" aria-label="Toggle dark mode" onclick="document.getElementById('themeToggle').click()">
+                        <i class="fas fa-moon ip-icon-moon" aria-hidden="true"></i>
+                        <i class="fas fa-sun ip-icon-sun" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <ul class="navbar-nav ms-auto mb-3 mb-lg-0">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link active" aria-current="page">About</a></li>
+                        <li class="nav-item"><a href="courses.html" class="nav-link">Programs</a></li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">Club</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="team.html" class="dropdown-item">Our Trainers</a></li>
+                                <li><a href="testimonial.html" class="dropdown-item">Transformations</a></li>
+                                <li><a href="login.html" class="dropdown-item">Member Portal</a></li>
+                                <li><a href="sitemap.html" class="dropdown-item">Site Directory</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-2 ms-lg-3">
+                        <button type="button" class="ip-theme-toggle d-none d-lg-inline-flex" id="themeToggle" aria-pressed="false" aria-label="Switch to dark mode" title="Toggle Dark Mode">
+                            <i class="fas fa-moon ip-icon-moon" aria-hidden="true"></i>
+                            <i class="fas fa-sun ip-icon-sun" aria-hidden="true"></i>
+                        </button>
+                        <button type="button" class="btn btn-primary px-3 py-2" data-bs-toggle="modal" data-bs-target="#modalBookDemo">
+                            Free Trial <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="ip-page-header">
+            <div class="container-xxl px-3 px-lg-4 text-center">
+                <h1 class="display-4 mb-2">About IronPulse Fitness</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb justify-content-center mb-0">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">About Club</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <section class="ip-section">
+            <div class="container-xxl px-3 px-lg-4">
+                <div class="row g-5 align-items-center mb-5">
+                    <div class="col-lg-6">
+                        <div class="ip-card overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=1200&q=85" class="img-fluid w-100" alt="Clean modern commercial fitness floor with spin bikes and racks at IronPulse Fitness" style="aspect-ratio:4/3;object-fit:cover;">
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <span class="ip-kicker mb-2">Main Club, Sector Z-4, Gulshan-e-Maymar</span>
+                        <h2 class="display-6 mb-3">Built For Discipline, Engineered For Results</h2>
+                        <p class="mb-3">IronPulse Fitness was founded in Gulshan-e-Maymar, Karachi with a clear standard: commercial biomechanics, hygienic climate-controlled floors, and certified floor coaches who stay actively engaged in your form and progression.</p>
+                        <p class="mb-4">Instead of overcrowded layouts and generic routines, every member receives structured onboarding, macro-aligned Pakistani meal blueprints, and dedicated batch hours — including a strictly private 11:00 AM – 4:00 PM ladies training schedule.</p>
+                        <div class="row g-3 mb-4">
+                            <div class="col-sm-6 small fw-semibold"><i class="fas fa-check-circle text-primary me-2" aria-hidden="true"></i>10+ Commercial Power Racks</div>
+                            <div class="col-sm-6 small fw-semibold"><i class="fas fa-check-circle text-primary me-2" aria-hidden="true"></i>Hammer-Style Plate Machines</div>
+                            <div class="col-sm-6 small fw-semibold"><i class="fas fa-check-circle text-primary me-2" aria-hidden="true"></i>Dedicated Turf &amp; Boxing Zone</div>
+                            <div class="col-sm-6 small fw-semibold"><i class="fas fa-check-circle text-primary me-2" aria-hidden="true"></i>11 AM–4 PM Ladies Exclusive Hours</div>
+                        </div>
+                        <div class="d-flex flex-wrap gap-3">
+                            <button type="button" class="btn btn-primary px-4" data-bs-toggle="modal" data-bs-target="#modalBookDemo">Claim Free Trial Pass</button>
+                            <a href="courses.html" class="btn btn-outline-primary px-4">View All 6 Programs</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 Feature Cards -->
+                <div class="row g-4 mb-5">
+                    <div class="col-lg-3 col-md-6">
+                        <button type="button" class="ip-feature-card w-100" data-feature-key="coaches">
+                            <div class="ip-feature-icon"><i class="fas fa-award" aria-hidden="true"></i></div>
+                            <h3 class="h5 mb-2">Certified Coaches</h3>
+                            <p class="ip-muted small mb-0">NSCA &amp; ACE-certified strength &amp; transformation specialists guiding every shift.</p>
+                            <span class="ip-feature-link">Inspect Standards <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                        </button>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <button type="button" class="ip-feature-card w-100" data-feature-key="machines">
+                            <div class="ip-feature-icon"><i class="fas fa-dumbbell" aria-hidden="true"></i></div>
+                            <h3 class="h5 mb-2">Imported Machines</h3>
+                            <p class="ip-muted small mb-0">Commercial racks, Hammer-style plates &amp; precision cardio row.</p>
+                            <span class="ip-feature-link">View Floor Specs <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                        </button>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <button type="button" class="ip-feature-card w-100" data-feature-key="diet">
+                            <div class="ip-feature-icon"><i class="fas fa-utensils" aria-hidden="true"></i></div>
+                            <h3 class="h5 mb-2">Custom Diet Plans</h3>
+                            <p class="ip-muted small mb-0">Macro &amp; Pakistani meal schedules for sustainable fat loss or lean bulk.</p>
+                            <span class="ip-feature-link">See Diet Approach <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                        </button>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <button type="button" class="ip-feature-card w-100" data-feature-key="ladies">
+                            <div class="ip-feature-icon"><i class="fas fa-shield-heart" aria-hidden="true"></i></div>
+                            <h3 class="h5 mb-2">Separate Ladies Slot</h3>
+                            <p class="ip-muted small mb-0">Private 11:00 AM – 4:00 PM women-only floor with female instructors.</p>
+                            <span class="ip-feature-link">Check Ladies Timings <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Club Results & Stats Strip -->
+                <div class="ip-stats-strip">
+                    <div class="row g-0">
+                        <div class="col-lg-3 col-sm-6 ip-stat-cell">
+                            <div class="ip-stat-value">500+</div>
+                            <div class="ip-stat-label">Active Members</div>
+                        </div>
+                        <div class="col-lg-3 col-sm-6 ip-stat-cell">
+                            <div class="ip-stat-value">120+</div>
+                            <div class="ip-stat-label">Body Transformations</div>
+                        </div>
+                        <div class="col-lg-3 col-sm-6 ip-stat-cell">
+                            <div class="ip-stat-value">15+</div>
+                            <div class="ip-stat-label">Certified Trainers</div>
+                        </div>
+                        <div class="col-lg-3 col-sm-6 ip-stat-cell">
+                            <div class="ip-stat-value">6 AM – 12 AM</div>
+                            <div class="ip-stat-label">Separate Ladies &amp; Gents Slots</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ip-section-alt">
+            <div class="container-xxl px-3 px-lg-4">
+                <div class="text-center mb-5">
+                    <span class="ip-kicker mb-2">Three Specialized Floors</span>
+                    <h2 class="display-6 mb-2">Club Equipment &amp; Training Zones</h2>
+                    <p class="ip-muted mb-0">Inspect floor square footage, machine inventory, and assigned trainers for each dedicated zone.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="ip-zone-card p-4 h-100 d-flex flex-column">
+                            <div class="ip-zone-media mb-3">
+                                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="Deadlift platform and Olympic barbell zone" loading="lazy">
+                            </div>
+                            <span class="small fw-bold text-primary text-uppercase mb-1">3,400 sq ft &bull; Main Floor</span>
+                            <h3 class="h5 mb-2">Iron &amp; Hypertrophy Floor</h3>
+                            <p class="small ip-muted mb-3">Calibrated Olympic barbells, squat cages, incline/flat bench stations, dumbbells from 2 kg to 60 kg, and Hammer-style plate machines.</p>
+                            <button type="button" class="btn btn-outline-primary btn-sm mt-auto w-100" data-zone-key="iron">
+                                Inspect Zone &amp; Equipment <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="ip-zone-card p-4 h-100 d-flex flex-column">
+                            <div class="ip-zone-media mb-3">
+                                <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=800&q=80" alt="Green turf HIIT and battle ropes functional zone" loading="lazy">
+                            </div>
+                            <span class="small fw-bold text-primary text-uppercase mb-1">2,100 sq ft &bull; Turf Deck</span>
+                            <h3 class="h5 mb-2">Turf, HIIT &amp; CrossFit Zone</h3>
+                            <p class="small ip-muted mb-3">Shock-absorbing turf lane with prowler sleds, heavy battle ropes, kettlebells, plyo boxes, gymnastics rings, and assault cardio rigs.</p>
+                            <button type="button" class="btn btn-outline-primary btn-sm mt-auto w-100" data-zone-key="turf">
+                                Inspect Zone &amp; Equipment <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="ip-zone-card p-4 h-100 d-flex flex-column">
+                            <div class="ip-zone-media mb-3">
+                                <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=80" alt="Boxing gloves inside combat zone" loading="lazy">
+                            </div>
+                            <span class="small fw-bold text-primary text-uppercase mb-1">1,800 sq ft &bull; Mezzanine</span>
+                            <h3 class="h5 mb-2">Combat &amp; Private Ladies Studio</h3>
+                            <p class="small ip-muted mb-3">Heavy punching bags, speed bags, padded grappling mats, and our mirrored studio for 11 AM–4 PM private ladies aerobics &amp; core classes.</p>
+                            <button type="button" class="btn btn-outline-primary btn-sm mt-auto w-100" data-zone-key="combat">
+                                Inspect Zone &amp; Equipment <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="ip-footer pt-5">
+        <div class="container-xxl px-3 px-lg-4 pb-4">
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <span class="h4 d-block mb-3 text-white" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;">IronPulse<span style="color:#8FC44F;">Fitness</span></span>
+                    <p class="small mb-3" style="color:#B4BDB0;">Gulshan-e-Maymar's premier tactical strength, fat-loss, ladies-only &amp; combat fitness club.</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="h6 text-uppercase mb-3">Quick Links</h4>
+                    <ul class="list-unstyled d-grid gap-1 mb-0">
+                        <li><a class="ip-footer-link" href="index.html"><i class="fas fa-angle-right" aria-hidden="true"></i> Home</a></li>
+                        <li><a class="ip-footer-link" href="courses.html"><i class="fas fa-angle-right" aria-hidden="true"></i> Programs &amp; Fees</a></li>
+                        <li><a class="ip-footer-link" href="team.html"><i class="fas fa-angle-right" aria-hidden="true"></i> Certified Trainers</a></li>
+                        <li><a class="ip-footer-link" href="testimonial.html"><i class="fas fa-angle-right" aria-hidden="true"></i> Transformations</a></li>
+                        <li><a class="ip-footer-link" href="sitemap.html"><i class="fas fa-angle-right" aria-hidden="true"></i> Site Directory</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="h6 text-uppercase mb-3">Club Contact</h4>
+                    <p class="small mb-2" style="color:#D7DDD3;"><i class="fas fa-location-dot me-2" style="color:#8FC44F;" aria-hidden="true"></i>Main Club, Sector Z-4, Gulshan-e-Maymar, Karachi</p>
+                    <p class="small mb-2" style="color:#D7DDD3;"><i class="fas fa-phone me-2" style="color:#8FC44F;" aria-hidden="true"></i>+92 300 1234567</p>
+                    <p class="small mb-0" style="color:#D7DDD3;"><i class="fas fa-envelope me-2" style="color:#8FC44F;" aria-hidden="true"></i>info@ironpulsefitness.pk</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="h6 text-uppercase mb-3">Newsletter</h4>
+                    <form class="ip-newsletter-form d-flex gap-2">
+                        <label for="footerEmailAbout" class="visually-hidden">Email address</label>
+                        <input id="footerEmailAbout" type="email" class="form-control form-control-sm" placeholder="Your email" autocomplete="email" required style="min-height:42px;">
+                        <button type="submit" class="btn btn-primary btn-sm px-3" style="min-height:42px;">Join</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="container-xxl px-3 px-lg-4">
+            <div class="ip-footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+                <span>&copy; 2026 <strong class="text-white">IronPulse Fitness</strong> — Gulshan-e-Maymar, Karachi.</span>
+                <div class="d-flex gap-3">
+                    <a class="ip-footer-link" href="login.html">Member Portal</a>
+                    <a class="ip-footer-link" href="contact.html">Contact Desk</a>
+                    <a class="ip-footer-link" href="sitemap.html">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem("ironpulse-theme") === "dark" ? "dark" : "light";
+                document.documentElement.setAttribute("data-theme", t);
+                var m = document.querySelector('meta[name="color-scheme"]');
+                if (m) m.setAttribute("content", t);
+            } catch (e) {}
+        })();
+    </script>
+    <title>Coach Sara Mansoor — Ladies Fitness &amp; Nutrition Specialist | IronPulse Fitness</title>
+    <meta name="keywords" content="Coach Sara Mansoor, female fitness trainer Karachi, ladies gym Gulshan-e-Maymar, PCOS nutrition coach">
+    <meta name="description" content="Profile of Coach Sara Mansoor — ACE-certified Ladies Fitness &amp; Nutrition Specialist leading the 11 AM–4 PM private ladies slot at IronPulse Fitness Karachi.">
+    <meta property="og:title" content="Coach Sara Mansoor | Ladies Fitness &amp; Nutrition Specialist">
+    <meta property="og:description" content="Private ladies aerobics, core strength, PCOS-friendly nutrition &amp; 1-on-1 women's transformations in Gulshan-e-Maymar.">
+    <meta property="og:type" content="profile">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=800&q=85">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/coaching-pro.css" rel="stylesheet">
+</head>
+
+<body>
+    <a href="#main-content" class="visually-hidden-focusable">Skip to main content</a>
+    <header>
+        <nav class="navbar navbar-expand-lg ip-navbar" aria-label="Primary Navigation">
+            <div class="container-xxl px-3 px-lg-4">
+                <a href="index.html" class="navbar-brand" aria-label="IronPulse Fitness Home">
+                    <svg class="ip-brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                        <rect width="64" height="64" rx="14" fill="#111812" stroke="#252A20" stroke-width="2"/>
+                        <path d="M32 8L52 15.5V31C52 43.5 43.5 52.8 32 56C20.5 52.8 12 43.5 12 31V15.5L32 8Z" fill="var(--ec-accent)" fill-opacity="0.22" stroke="var(--ec-accent)" stroke-width="2.5"/>
+                        <path d="M18 28H21V36H18V28ZM43 28H46V36H43V28ZM22 24.5H25.5V39.5H22V24.5ZM38.5 24.5H42V39.5H38.5V24.5ZM25.5 30.2H38.5V33.8H25.5V30.2Z" fill="#FFFFFF"/>
+                    </svg>
+                    <span>IronPulse<span style="color:var(--ec-accent);">Fitness</span></span>
+                </a>
+                <div class="d-flex align-items-center gap-2 ms-auto d-lg-none">
+                    <button type="button" class="ip-theme-toggle" aria-label="Toggle dark mode" onclick="document.getElementById('themeToggle').click()">
+                        <i class="fas fa-moon ip-icon-moon" aria-hidden="true"></i>
+                        <i class="fas fa-sun ip-icon-sun" aria-hidden="true"></i>
+                    </button>
+                    <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <ul class="navbar-nav ms-auto mb-3 mb-lg-0">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item"><a href="courses.html" class="nav-link">Programs</a></li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle active" role="button" data-bs-toggle="dropdown" aria-expanded="false">Club</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="team.html" class="dropdown-item active" aria-current="page">Our Trainers</a></li>
+                                <li><a href="testimonial.html" class="dropdown-item">Transformations</a></li>
+                                <li><a href="login.html" class="dropdown-item">Member Portal</a></li>
+                                <li><a href="sitemap.html" class="dropdown-item">Site Directory</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-2 ms-lg-3">
+                        <button type="button" class="ip-theme-toggle d-none d-lg-inline-flex" id="themeToggle" aria-pressed="false" aria-label="Switch to dark mode" title="Toggle Dark Mode">
+                            <i class="fas fa-moon ip-icon-moon" aria-hidden="true"></i>
+                            <i class="fas fa-sun ip-icon-sun" aria-hidden="true"></i>
+                        </button>
+                        <button type="button" class="btn btn-primary px-3 py-2" data-bs-toggle="modal" data-bs-target="#modalBookDemo" data-slot="Ladies Exclusive (11 AM - 4 PM)" data-program="Ladies-Only Fitness & Aerobics">
+                            Free Trial <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="ip-page-header">
+            <div class="container-xxl px-3 px-lg-4 text-center">
+                <h1 class="display-4 mb-2">Coach Sara Mansoor</h1>
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb justify-content-center mb-0">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item"><a href="team.html">Our Trainers</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Coach Sara Mansoor</li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <section class="ip-section">
+            <div class="container-xxl px-3 px-lg-4">
+                <div class="row g-5 align-items-start">
+                    <div class="col-lg-4">
+                        <div class="ip-card overflow-hidden mb-4">
+                            <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=720&q=85" class="img-fluid w-100" alt="Coach Sara Mansoor portrait" style="aspect-ratio:4/5;object-fit:cover;object-position:top center;">
+                            <div class="p-4">
+                                <span class="ip-kicker mb-2">ACE Certified &bull; 8+ Years Experience</span>
+                                <h2 class="h4 mb-1">Coach Sara Mansoor</h2>
+                                <p class="small ip-muted mb-3">Ladies Fitness &amp; Nutrition Specialist</p>
+                                <div class="d-grid gap-2">
+                                    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalBookDemo" data-slot="Ladies Exclusive (11 AM - 4 PM)" data-program="Ladies-Only Fitness & Aerobics">Book Ladies Trial With Sara</button>
+                                    <button type="button" class="btn btn-outline-primary" onclick="return ecDownloadPlan('ladies');">Download Ladies Fitness Plan</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-8">
+                        <div class="ip-card p-4 p-md-5 mb-4">
+                            <h2 class="h3 mb-3">Coaching Philosophy &amp; Background</h2>
+                            <p class="mb-3">Coach Sara Mansoor directs the daily 11:00 AM – 4:00 PM private ladies session at IronPulse Fitness Sector Z-4. Certified in functional women's conditioning and sports nutrition, she has helped over 50 female clients across Gulshan-e-Maymar build strength, resolve back pain, and manage hormonal weight fluctuations.</p>
+                            <p class="mb-4">Her sessions blend energizing aerobics, glute/core resistance circuits, and sustainable Pakistani home-kitchen meal schedules tailored for homemakers, university athletes, and working mothers.</p>
+
+                            <h3 class="h5 mb-3">Core Specialties &amp; Credentials</h3>
+                            <div class="d-flex flex-wrap gap-2 mb-4">
+                                <span class="ip-kicker">ACE Group &amp; Personal Fitness</span>
+                                <span class="ip-kicker">PCOS &amp; Post-Partum Training</span>
+                                <span class="ip-kicker">Aerobics &amp; Core Sculpt</span>
+                                <span class="ip-kicker">Home-Cooked Desi Meal Charts</span>
+                            </div>
+
+                            <h3 class="h5 mb-3">Programs &amp; Floor Shift</h3>
+                            <ul class="list-unstyled d-grid gap-2 mb-0">
+                                <li><i class="fas fa-shield-heart text-primary me-2" aria-hidden="true"></i><a href="program-ladies.html" class="fw-semibold">Ladies-Only Fitness &amp; Aerobics (Rs. 3,500/mo)</a></li>
+                                <li><i class="fas fa-user-check text-primary me-2" aria-hidden="true"></i><a href="program-personal.html" class="fw-semibold">1-on-1 Personal Transformation (Rs. 8,500/mo)</a></li>
+                                <li><i class="fas fa-clock text-primary me-2" aria-hidden="true"></i>Private Ladies Floor Hours: Mon–Sat 11:00 AM – 4:00 PM</li>
+                            </ul>
+                        </div>
+
+                        <div class="d-flex flex-wrap gap-2">
+                            <a href="trainer-zohaib.html" class="btn btn-ip-ghost">Next Coach: Coach Zohaib Khan <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+                            <a href="team.html" class="btn btn-outline-primary">All Trainers</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="ip-footer pt-5">
+        <div class="container-xxl px-3 px-lg-4 pb-4">
+            <div class="ip-footer-bottom d-flex justify-content-between flex-wrap gap-2">
+                <span>&copy; 2026 <strong class="text-white">IronPulse Fitness</strong> — Main Club, Sector Z-4, Gulshan-e-Maymar, Karachi.</span>
+                <div class="d-flex gap-3"><a class="ip-footer-link" href="team.html">Trainers</a><a class="ip-footer-link" href="contact.html">Contact</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
